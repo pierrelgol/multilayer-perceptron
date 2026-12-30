@@ -1,4 +1,9 @@
 .zig-cache/
 zig-out/
 zig-pkg/
+.zig-toolchain/
 *.o
+/mlp
+/data_*.csv
+/*.zon
+!/build.zig.zon

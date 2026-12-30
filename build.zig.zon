@@ -1,0 +1,19 @@
+.{
+    .name = .multilayer_perceptron,
+    .version = "1.0.0",
+    .fingerprint = 0xca2c2e97e3827eae,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .raylib = .{
+            .url = "https://github.com/raysan5/raylib/archive/refs/tags/6.2.tar.gz",
+            .hash = "raylib-6.0.0-whq8uDpYOAVcH_KyOZ0--nYF1dEsjdQ5r4e9R24UkQOi",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
